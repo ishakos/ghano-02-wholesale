@@ -266,9 +266,9 @@ document.getElementById("orderForm")?.addEventListener("submit", async function 
 });
 
 const PACK_PRICES = {
-  "10 كتاب": 5700,
-  "30 كتاب": 16500,
-  "70 كتاب": 36400,
+  "5 كتاب": 4500,
+  "10 كتاب": 6500,
+  //"30 كتاب": 16500,
 };
 
 function extractPrice(packString) {
