@@ -267,7 +267,7 @@ document.getElementById("orderForm")?.addEventListener("submit", async function 
 
 const PACK_PRICES = {
   "5 كتاب": 4500,
-  "10 كتاب": 6500,
+  "10 كتاب": 7500,
   //"30 كتاب": 16500,
 };
 
